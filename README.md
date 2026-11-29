@@ -50,8 +50,7 @@ the manual annotation.
   ground-truth masks on validation and test images.
 
 **2. Quantitative feature extraction**
-Descriptors are computed only inside the segmented regions (after cleaning the
-masks by removing small objects and holes) and grouped in families:
+Descriptors are computed only inside the segmented regions and grouped in families:
 - **Morphometric:** area, perimeter, eccentricity, solidity, circularity and
   other shape measures, summarised with statistics across objects
 - **Intensity and gradient:** grayscale statistics and Sobel filter responses
